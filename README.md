@@ -1,1 +1,0 @@
-# Docker20-08-2026-jueves-tallerecho.echo Repositorio del taller practico. 4 escenarios progresivos:echo 1. WordPress + MySQLecho 2. API REST Node.js + PostgreSQLecho 3. Aplicacion con cache Redisecho 4. CI/CD con GitHub Actions - DockerHub
